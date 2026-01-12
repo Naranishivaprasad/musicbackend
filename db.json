@@ -1,0 +1,164 @@
+{
+  "songs": [
+    {
+      "id": 1,
+      "songTitle": "Kesariya",
+      "singer": "Arijit Singh",
+      "movieImage": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4",
+      "musicSrc": "../audios/timeless-playboi-carti-x-the-weeknd-type-beat-315481.mp3"
+    },
+    {
+      "id": 2,
+      "songTitle": "Tum Hi Ho",
+      "singer": "Arijit Singh",
+      "movieImage": "https://images.unsplash.com/photo-1524985069026-dd778a71c7b4",
+      "musicSrc": "/audios/tgehra-hua-from-dhurandhar-450549.mp3"
+    },
+    {
+      "id": 3,
+      "songTitle": "Jai Ho",
+      "singer": "A. R. Rahman",
+      "movieImage": "https://images.unsplash.com/photo-1502134249126-9f3755a50d78",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+    },
+    {
+      "id": 4,
+      "songTitle": "Naatu Naatu",
+      "singer": "Rahul Sipligunj",
+      "movieImage": "https://images.unsplash.com/photo-1497032628192-86f99bcd76bc",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+    },
+    {
+      "id": 5,
+      "songTitle": "Kala Chashma",
+      "singer": "Badshah",
+      "movieImage": "https://images.unsplash.com/photo-1505685296765-3a2736de412f",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+    },
+    {
+      "id": 6,
+      "songTitle": "Apna Bana Le",
+      "singer": "Arijit Singh",
+      "movieImage": "https://images.unsplash.com/photo-1514516870926-20600b0c1a4f",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3"
+    },
+    {
+      "id": 7,
+      "songTitle": "Chaiyya Chaiyya",
+      "singer": "Sukhwinder Singh",
+      "movieImage": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3"
+    },
+    {
+      "id": 8,
+      "songTitle": "Butta Bomma",
+      "singer": "Armaan Malik",
+      "movieImage": "https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3"
+    },
+    {
+      "id": 9,
+      "songTitle": "Ghungroo",
+      "singer": "Arijit Singh",
+      "movieImage": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3"
+    },
+    {
+      "id": 10,
+      "songTitle": "Malang",
+      "singer": "Ved Sharma",
+      "movieImage": "https://images.unsplash.com/photo-1515169067865-5387ec356754",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3"
+    },
+    {
+      "id": 11,
+      "songTitle": "Samajavaragamana",
+      "singer": "Sid Sriram",
+      "movieImage": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3"
+    },
+    {
+      "id": 12,
+      "songTitle": "Raataan Lambiyan",
+      "singer": "Jubin Nautiyal",
+      "movieImage": "https://images.unsplash.com/photo-1506157786151-b8491531f063",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3"
+    },
+    {
+      "id": 13,
+      "songTitle": "Vachadayyo Saami",
+      "singer": "Sid Sriram",
+      "movieImage": "https://images.unsplash.com/photo-1508973378896-ec9c6c44f5b4",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3"
+    },
+    {
+      "id": 14,
+      "songTitle": "Brown Rang",
+      "singer": "Yo Yo Honey Singh",
+      "movieImage": "https://images.unsplash.com/photo-1495433324511-bf8e92934d90",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3"
+    },
+    {
+      "id": 15,
+      "songTitle": "Perfect",
+      "singer": "Ed Sheeran",
+      "movieImage": "https://images.unsplash.com/photo-1497032205916-ac775f0649ae",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3"
+    },
+    {
+      "id": 16,
+      "songTitle": "Believer",
+      "singer": "Imagine Dragons",
+      "movieImage": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3"
+    },
+    {
+      "id": 17,
+      "songTitle": "Levitating",
+      "singer": "Dua Lipa",
+      "movieImage": "https://images.unsplash.com/photo-1487180144351-b8472da7d491",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-17.mp3"
+    },
+    {
+      "id": 18,
+      "songTitle": "Cheap Thrills",
+      "singer": "Sia",
+      "movieImage": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-18.mp3"
+    },
+    {
+      "id": 19,
+      "songTitle": "Shape of You",
+      "singer": "Ed Sheeran",
+      "movieImage": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-19.mp3"
+    },
+    {
+      "id": 20,
+      "songTitle": "Blinding Lights",
+      "singer": "The Weeknd",
+      "movieImage": "https://images.unsplash.com/photo-1518972559570-0c7a3d1a82d2",
+      "musicSrc": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-20.mp3"
+    }
+  ],
+  "users": [
+    {
+      "id": "18e9",
+      "name": "shiva",
+      "email": "naranishivaprasad909@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "b972",
+      "name": "raju",
+      "email": "raju@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "b705",
+      "name": "teja",
+      "email": "teja@gmail.com",
+      "password": "123456"
+    }
+  ]
+}
